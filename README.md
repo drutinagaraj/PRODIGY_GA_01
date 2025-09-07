@@ -108,8 +108,8 @@ Your `data.txt` file should contain:
 
 Example:
 ```
-Hello I am Huzaif Deshmukh.
-First year engineering student specializing in Artificial Intelligence and Data Science.
+Hello I am Druti N.
+Third year engineering student specializing in Computer Science and Engineering.
 Currently working with Prodigy Infotech as a Generative AI intern.
 ```
 
